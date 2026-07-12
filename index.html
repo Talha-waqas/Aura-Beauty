@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AURA Beauty - Experience luxury high-end makeup, premium foundations, lipsticks, and beauty essentials crafted with clean, ethical ingredients.">
+    <title>AURA Beauty | Premium Luxury Makeup & Cosmetics</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Style Sheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Scroll Indicator Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Sticky & Transparent Header -->
+    <header id="main-header" class="header-transparent">
+        <div class="header-banner">
+            <p>COMPLIMENTARY SHIPPING ON ORDERS OVER $75 • 3 COMPLIMENTARY SAMPLES WITH EVERY ORDER</p>
+        </div>
+        <div class="header-main-container">
+            <div class="header-content">
+                <!-- Hamburger Menu for Mobile -->
+                <button id="mobile-menu-trigger" aria-label="Toggle Mobile Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+
+                <!-- Navigation Links Left -->
+                <nav class="nav-desktop nav-left">
+                    <a href="#/" class="nav-link active">Home</a>
+                    <a href="#/shop" class="nav-link" id="shop-nav-trigger">Shop <i class="fa-solid fa-chevron-down nav-chevron"></i></a>
+                    <a href="#/brands" class="nav-link">Brands</a>
+                    <a href="#/offers" class="nav-link text-accent">Offers</a>
+                </nav>
+
+                <!-- Luxury Logo Center -->
+                <div class="header-logo-container">
+                    <a href="#/" class="luxury-logo">A U R A</a>
+                </div>
+
+                <!-- Navigation Links Right -->
+                <nav class="nav-desktop nav-right">
+                    <a href="#/blog" class="nav-link">Editorial</a>
+                    <a href="#/about" class="nav-link">About</a>
+                    <a href="#/contact" class="nav-link">Contact</a>
+                </nav>
+
+                <!-- Actions (Search, Wishlist, Account, Cart) -->
+                <div class="header-actions">
+                    <button id="search-trigger" class="action-btn" aria-label="Search Collection"><i class="fa-solid fa-magnifying-glass"></i></button>
+                    <a href="#/account" class="action-btn" aria-label="My Account"><i class="fa-solid fa-user"></i></a>
+                    <button id="wishlist-trigger" class="action-btn" aria-label="Wishlist"><i class="fa-solid fa-heart"></i><span class="badge" id="wishlist-count">0</span></button>
+                    <button id="cart-trigger" class="action-btn" aria-label="Cart"><i class="fa-solid fa-bag-shopping"></i><span class="badge" id="cart-count">0</span></button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Luxury Mega Menu -->
+        <div id="mega-menu" class="mega-menu-container">
+            <div class="mega-menu-content">
+                <div class="mega-menu-column">
+                    <h3>Featured Collections</h3>
+                    <ul>
+                        <li><a href="#/shop?collection=limited">Limited Edition</a></li>
+                        <li><a href="#/shop?collection=kits">Makeup Kits & Sets</a></li>
+                        <li><a href="#/shop?collection=new">New Arrivals</a></li>
+                        <li><a href="#/shop?collection=bestsellers">Best Sellers</a></li>
+                    </ul>
+                </div>
+                <div class="mega-menu-column">
+                    <h3>Face Collection</h3>
+                    <ul>
+                        <li><a href="#/shop?category=foundation">Luminous Foundation</a></li>
+                        <li><a href="#/shop?category=concealer">Perfecting Concealer</a></li>
+                        <li><a href="#/shop?category=powder">Setting Powder</a></li>
+                        <li><a href="#/shop?category=blush">Radiant Blush & Bronzer</a></li>
+                    </ul>
+                </div>
+                <div class="mega-menu-column">
+                    <h3>Lip & Eye Collection</h3>
+                    <ul>
+                        <li><a href="#/shop?category=lipstick">Velvet Lipstick</a></li>
+                        <li><a href="#/shop?category=lipgloss">High-Shine Gloss</a></li>
+                        <li><a href="#/shop?category=eyeshadow">Signature Eyeshadows</a></li>
+                        <li><a href="#/shop?category=mascara">Volumizing Mascara</a></li>
+                    </ul>
+                </div>
+                <div class="mega-menu-column">
+                    <h3>Shop by Occasion</h3>
+                    <ul>
+                        <li><a href="#/shop?occasion=bridal">Bridal Elegance</a></li>
+                        <li><a href="#/shop?occasion=glowing">Golden Hour Glow</a></li>
+                        <li><a href="#/shop?occasion=editorial">Red Carpet Drama</a></li>
+                        <li><a href="#/shop?occasion=gifts">Gift Guide</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Menu Drawer -->
+    <div id="mobile-nav-drawer" class="drawer-mobile">
+        <div class="mobile-nav-header">
+            <span class="luxury-logo">A U R A</span>
+            <button id="mobile-nav-close" class="close-btn" aria-label="Close Mobile Nav"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="mobile-nav-body">
+            <a href="#/" class="mobile-nav-item">Home</a>
+            <a href="#/shop" class="mobile-nav-item">Shop All Makeup</a>
+            <a href="#/brands" class="mobile-nav-item">Shop By Brand</a>
+            <a href="#/offers" class="mobile-nav-item text-accent">Exclusive Offers</a>
+            <a href="#/blog" class="mobile-nav-item">Editorial Blog</a>
+            <a href="#/about" class="mobile-nav-item">Our Story & Ingredients</a>
+            <a href="#/contact" class="mobile-nav-item">Contact Us</a>
+            <a href="#/faq" class="mobile-nav-item">FAQs & Help</a>
+        </div>
+    </div>
+
+    <!-- Luxury Predictive Search Overlay -->
+    <div id="search-overlay" class="overlay-container">
+        <div class="search-overlay-box">
+            <div class="search-header">
+                <input type="text" id="predictive-search-input" placeholder="Search for luxury beauty..." autocomplete="off">
+                <button id="search-close" class="close-btn" aria-label="Close Search"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="search-suggestions-container">
+                <div class="search-suggestions-left">
+                    <div class="trending-searches">
+                        <h4>Trending Searches</h4>
+                        <ul id="trending-list">
+                            <li><a href="#/shop?search=Luminous">Luminous Foundation</a></li>
+                            <li><a href="#/shop?search=Velvet">Velvet Matte Lipstick</a></li>
+                            <li><a href="#/shop?search=Rose">Rose Gold Palette</a></li>
+                            <li><a href="#/shop?search=Hydrating">Hydrating Primer</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="search-results-right" id="search-results-viewport">
+                    <p class="search-placeholder-text">Type to search for products, brands, or collections...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Wishlist Drawer -->
+    <div id="wishlist-drawer" class="drawer-container">
+        <div class="drawer-header">
+            <h2>Your Wishlist</h2>
+            <button id="wishlist-close" class="close-btn" aria-label="Close Wishlist"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="drawer-body" id="wishlist-drawer-items">
+            <!-- Dynamic Content -->
+            <p class="empty-message">Your luxury wishlist is currently empty.</p>
+        </div>
+    </div>
+
+    <!-- Cart Drawer -->
+    <div id="cart-drawer" class="drawer-container">
+        <div class="drawer-header">
+            <h2>Shopping Bag</h2>
+            <button id="cart-close" class="close-btn" aria-label="Close Cart"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="drawer-body" id="cart-drawer-items">
+            <!-- Dynamic Content -->
+            <p class="empty-message">Your shopping bag is empty.</p>
+        </div>
+        <div class="cart-drawer-footer" id="cart-drawer-footer-sec">
+            <div class="gift-wrap-option">
+                <label class="checkbox-container">
+                    <input type="checkbox" id="gift-wrap-toggle">
+                    <span class="checkmark"></span>
+                    <i class="fa-solid fa-gift gift-icon"></i> Add Signature Luxury Gift Wrap (+$5.00)
+                </label>
+            </div>
+            <div class="cart-summary-line">
+                <span>Subtotal</span>
+                <span id="cart-subtotal">$0.00</span>
+            </div>
+            <div class="cart-summary-line shipping-bar-container">
+                <span id="shipping-progress-text">Spend $75.00 more for Free Shipping</span>
+                <div class="shipping-progress-track">
+                    <div class="shipping-progress-fill" style="width: 0%"></div>
+                </div>
+            </div>
+            <a href="#/checkout" class="btn btn-primary btn-block text-center" id="checkout-drawer-btn">Proceed to Checkout</a>
+        </div>
+    </div>
+
+    <!-- SPA VIEWPORT -->
+    <main id="app-viewport">
+        <!-- Dynmically loaded content from app.js router -->
+    </main>
+
+    <!-- Luxury Multi-Column Footer -->
+    <footer class="luxury-footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-col branding-col">
+                    <span class="luxury-logo">A U R A</span>
+                    <p class="footer-brand-tag">Crafting premium, high-performance beauty rituals with clean, sensory formulas for the modern connoisseur.</p>
+                    <div class="footer-socials">
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Explore</h3>
+                    <ul>
+                        <li><a href="#/shop">Shop All Makeup</a></li>
+                        <li><a href="#/shop?collection=new">New Arrivals</a></li>
+                        <li><a href="#/shop?collection=bestsellers">Best Sellers</a></li>
+                        <li><a href="#/brands">Featured Brands</a></li>
+                        <li><a href="#/offers">Exclusive Offers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>The House</h3>
+                    <ul>
+                        <li><a href="#/about">Our Story</a></li>
+                        <li><a href="#/blog">Editorial Journal</a></li>
+                        <li><a href="#/about#ethical">Ethical Beauty & Sourcing</a></li>
+                        <li><a href="#/contact">Store Location</a></li>
+                        <li><a href="#/faq">FAQs & Customer Care</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Concierge Services</h3>
+                    <ul>
+                        <li><a href="#/contact">Virtual Artistry Consultation</a></li>
+                        <li><a href="#/faq?tab=shipping">Shipping & Return Policy</a></li>
+                        <li><a href="#/account">Order Tracking & Returns</a></li>
+                        <li><a href="#/privacy">Privacy Policy</a></li>
+                        <li><a href="#/terms">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col newsletter-col">
+                    <h3>The AURA Newsletter</h3>
+                    <p>Subscribe to receive early access to limited collections, artistry masterclasses, and curated private offers.</p>
+                    <form id="footer-newsletter-form" class="newsletter-form">
+                        <div class="input-group">
+                            <input type="email" placeholder="Your Email Address" required aria-label="Email Address">
+                            <button type="submit" aria-label="Subscribe"><i class="fa-solid fa-arrow-right-long"></i></button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 AURA Beauty House. All Rights Reserved.</p>
+                <div class="payment-icons">
+                    <i class="fa-brands fa-cc-visa" title="Visa"></i>
+                    <i class="fa-brands fa-cc-mastercard" title="Mastercard"></i>
+                    <i class="fa-brands fa-cc-amex" title="American Express"></i>
+                    <i class="fa-brands fa-cc-apple-pay" title="Apple Pay"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main JavaScript Application -->
+    <script src="app.js"></script>
+</body>
+</html>
